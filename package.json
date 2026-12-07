@@ -12,9 +12,9 @@
     "fmt:check": "vp fmt --check"
   },
   "dependencies": {
-    "@mantine/core": "^8.3.5",
-    "@mantine/dates": "^8.3.5",
-    "@mantine/hooks": "^8.3.5",
+    "@mantine/core": "^9.0.0",
+    "@mantine/dates": "^9.0.0",
+    "@mantine/hooks": "^9.0.0",
     "@tabler/icons-react": "^3.35.0",
     "@tanstack/react-query": "^5.90.5",
     "clsx": "^2.1.1",
